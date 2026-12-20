@@ -1,4 +1,4 @@
-name: rabbit-ablation-cnn
+name: rabbit
 channels:
   - conda-forge
 dependencies:
